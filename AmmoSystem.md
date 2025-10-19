@@ -29,7 +29,7 @@
   |:--:|:--:|
   |AWL_AmmoCapacity|弹匣容量|
   |AWL_BackAmmoCapacity|最大备弹数|
-  |AWL_ReloadingTime|装填时间，单位为秒|
+  |AWL_ReloadingTime|装填时间，单位为秒，负数代表无法装填，值为-1时将不会在武器面板显示|
 ***
   |字段|含义|
   |:--:|:--:|
@@ -75,5 +75,6 @@
   |reloadingTime|装填时间，单位为秒|
   
   gizmo绘制是通过hediff实现的，若有mod清除了对应hediff将会使得显示失效，但不影响功能，重新装备也能修复。
+
   考虑到武器掉落清除hediff曾导致邪教徒吟诵袭击发生递归错误（本mod已修复），如遇到相似情况可向我汇报修复。
   
