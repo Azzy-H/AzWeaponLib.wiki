@@ -1,5 +1,3 @@
-# HediffAbilityTurret
-***
 ## 目的
 ***
   让pawn自动索敌并施放带有 `TurretAbility` 扩展的 Ability，并可通过不同的 `HediffDef` 将多组 Ability 分开控制。
