@@ -1,3 +1,5 @@
+# AmmoSystem
+***
 ## 目的
 ***
   实现需要装填的武器（可配置是否消耗弹药），用于给武器一个新的平衡维度，或是避开傻逼泰南的乱开枪+射击专家的神秘0前摇。
@@ -29,7 +31,7 @@
   |:--:|:--:|
   |AWL_AmmoCapacity|弹匣容量|
   |AWL_BackAmmoCapacity|最大备弹数|
-  |AWL_ReloadingTime|装填时间，单位为秒，负数代表无法装填，值为-1时将不会在武器面板显示|
+  |AWL_ReloadingTime|装填时间，单位为秒，值为-1时将不会在武器面板显示|
 ***
   |字段|含义|
   |:--:|:--:|
@@ -41,6 +43,14 @@
   |ammunitionDef|装填弹药所消耗的物品，当非Null时，启用备用弹药系统|
   |ammoCountPerAmmunitionBox|每个弹药物品给与的弹药数量|
   |canMoveWhenReload|是否可移动装填|
+## 可用类型
+***
+  ```
+  AzWeaponLib.AmmoSystem.CompAmmo
+  AzWeaponLib.AmmoSystem.CompNoMagzineAmmo
+  ```
+  CompAmmo为基类，CompNoMagzineAmmo实现了备弹直接弹匣功能。
+
 ## 重要方法/属性
 ***
   ```
@@ -66,8 +76,7 @@
   - HellDivers Weapon Pack: 
   ```HDWeapon.CompAmmoSourceable```
 ## 注意事项
-***  
+***
   gizmo绘制是通过hediff实现的，若有mod清除了对应hediff将会使得显示失效，但不影响功能，重新装备也能修复。
-
   考虑到武器掉落清除hediff曾导致邪教徒吟诵袭击发生递归错误（本mod已修复），如遇到相似情况可向我汇报修复。
   
