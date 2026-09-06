@@ -1,3 +1,5 @@
+# SpecialProjectile
+***
 ## 目的
 ***
   某些我认为可能会复用的特殊投射物
@@ -76,10 +78,12 @@
     </projectile>
     <modExtensions>
       <li Class="AzWeaponLib.SpecialProjectile.HomingProjectileDef">
-        <speedRangeOverride>28~32</speedRangeOverride>
+        <speedRangeOverride>24~36</speedRangeOverride>
         <hitChance>1</hitChance>
         <homingSpeed>0.07</homingSpeed>
-        <initRotateAngle>45</initRotateAngle>
+        <initRotateAngle>15</initRotateAngle>
+        <homingRotateErrorRange>15</homingRotateErrorRange>
+        <recalculateRotateErrorTick>20</recalculateRotateErrorTick>
         <speedChangePerTick>0.4</speedChangePerTick>
         <proximityFuseRange>1.9</proximityFuseRange><!--近炸距离，大于0为近炸投射物-->
         <destroyTicksAfterLosingTrack>0~2</destroyTicksAfterLosingTrack>
@@ -162,11 +166,11 @@
   |speedChangePerTick|速度变化率，用于实现中段加速|
   |speedRangeOverride|速度分布，用于一次性发射多枚导弹时从视觉上将其分开，缺省则用ProjectileProperties数据|
   
-  2. ModExtension_Cone
+  1. ModExtension_Cone
 
   |字段|含义|
   |:--:|:--:|
-  |coneAngle|锥形爆炸角度|
+  |coneAngle|锥形爆炸角度，缺省为Null，为圆形范围|
   |coneRange|锥形爆炸半径|
   |repeatExplosionCount|爆炸重复次数，可以将高数值爆炸裁成多次低数值爆炸降低致死率|
   |fragment|弹片，通常和穿透投射物或者爆炸投射物一同使用|
