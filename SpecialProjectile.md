@@ -1,7 +1,7 @@
 # SpecialProjectile
-***
+
 ## 目的
-***
+
   某些我认为可能会复用的特殊投射物
 ## 例程
 ***
@@ -193,7 +193,7 @@
   </ThingDef>
   ```
 ## 字段含义
-***
+
   - 电弧
   
   |字段|含义|
@@ -294,7 +294,7 @@
   |AzWeaponLib.SpecialProjectile.JetProjectile_FlameField|在上面基础上把速度与热量写入地图级火焰速度场（AzWeaponLib.VFX.FlameFieldComponent）|
 
 ## 注意事项
-***
+
   导弹要注意是否为高角。
   反射采用"法向压扁 + 切向补偿"而不是镜面反射：正面撞墙时射流沿墙面转 90° 走掉，不会折回发射位置；
   弹性碰撞就调高 restitutionHeadOn，非弹性碰撞就调低 speedRetainHeadOn。
