@@ -4,7 +4,7 @@
 
   某些我认为可能会复用的特殊投射物
 ## 例程
-***
+
   - 电弧
   ```
   <ThingDef ParentName="BaseBullet" Name="SR_ElectricArcBase">
