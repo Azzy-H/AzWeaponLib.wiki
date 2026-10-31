@@ -1,11 +1,11 @@
 # Verbs
-***
+
 ## 目的
-***
+
   和AmmoSystem配合实现需要装填的武器，以及一些花里胡哨的小功能。
   可用脱离CompAmmo单独使用其霰弹和机枪特性
 ## 例程
-***
+
   下列均为缺省值，缺失部分verbprop的通用字段
 ```
 <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
@@ -17,7 +17,7 @@
 </li>
 ```
 ## 字段含义
-***
+
   |字段|含义|
   |:--:|:--:|
   |bulletsPerShot|每次射击的弹丸数|
@@ -28,7 +28,7 @@
   |projectileOriginOffset|子弹发射的初始位置偏移|
   |useAimingDelayFactor|是否使用PAWN的瞄准时间乘数|
 ## 可用类型
-***
+
   ```
   Verb_ShootWithAmmo
   Verb_ShootWithAmmoConstantly
